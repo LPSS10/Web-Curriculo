@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/Status-Ativo-brightgreen?style=for-the-badge)
 
 > 🔗 **Demonstração ao Vivo:** [https://lpss10.github.io/Web-Curriculo/](https://lpss10.github.io/Web-Curriculo/)
-
+![Preview da Aplicação](preview.png)
 Currículo online multipágina desenvolvido em **HTML5** para apresentar a trajetória acadêmica, formação complementar, experiência profissional e canais de contato de **Luís Paulo da Silva de Siqueira** (com atuação nas áreas de Tecnologia, Educação, Gestão/RH e Atendimento).
 
 ## 📑 Páginas e Conteúdo
